@@ -9,5 +9,5 @@ Cones, conical horns and funnels become the empty vessels to hold those experien
 
 ![[files/01_not_yet_sound/1.jpg|450]]
 
-![[7.jpg|450]]
+![[files/01_not_yet_sound/7.jpg|450]]
 [Photos](panel:not_yet_sound_photos)
